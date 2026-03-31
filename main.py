@@ -1,7 +1,6 @@
 import cbsodata
 import pandas as pd
 import matplotlib.pyplot as plt
-import matplotlib.ticker as mticker
 import numpy as np
 import textwrap
 
@@ -10,6 +9,7 @@ import textwrap
 # CBS table 85366ENG: Labor participation; position in the household
 # Source: https://opendata.cbs.nl/#/CBS/en/dataset/85366ENG/table?ts=1774703557855
 
+print("Fetching data from CBS API")
 df = pd.DataFrame(cbsodata.get_data("85366ENG"))
 print("Finished fetching data from CBS API")
 

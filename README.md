@@ -2,9 +2,9 @@
 
 ## Summary
 From the data available on the CBS portal, the Labor participation rate according to 
-position in the household stood out the most. A visualization was created to ask the 
-question 'How does household position affect labour participation, and does it affect 
-men and women differently?' From the data for the most recent complete year, 2025, 
+position in the household stood out the most. A visualization was created to explore the 
+question 'How differently does household position affect labour participation for 
+men and women?' From the data for the most recent complete year, 2025, 
 the findings show that across all positions of Single person, Parent in single-parent 
 household, Partner in couple with child(ren), and Partner in couple without child(ren), 
 there is a steady gender gap in net labour participation rate of around 10%. The 
